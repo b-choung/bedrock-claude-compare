@@ -2,7 +2,7 @@
 
 같은 요청 바디를 **Claude API**와 **Amazon Bedrock**에 번갈아 보내서 latency·토큰·추출 결과를 비교하는 스크립트입니다.
 
-실습 과정과 삽질 기록: [블로그 링크]
+실습 과정과 삽질 기록: [Claude API와 Amazon Bedrock: 직접 호출해 본 기록](https://wobble-doodle.vercel.app/blog/claude-api-vs-amazon-bedrock)
 
 측정 결과 요약(fixture 5건 × 2플랫폼 × 3회 = 30회, `claude-opus-4-6`):
 
