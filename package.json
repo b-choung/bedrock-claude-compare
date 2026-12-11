@@ -1,0 +1,26 @@
+{
+  "name": "bedrock-claude-compare",
+  "version": "1.0.0",
+  "description": "같은 요청 바디로 Claude API와 Amazon Bedrock을 번갈아 호출해 latency·토큰·추출 결과를 비교하는 스크립트",
+  "license": "MIT",
+  "private": false,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dry": "node compare.ts --dry-run",
+    "smoke": "node compare.ts --smoke",
+    "compare": "node compare.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/bedrock-sdk": "0.36.0",
+    "@anthropic-ai/sdk": "^0.120.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3"
+  }
+}

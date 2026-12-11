@@ -1,0 +1,13 @@
+node_modules/
+
+# 키가 들어갑니다. .env.example 만 커밋합니다.
+.env
+.env.*
+!.env.example
+
+# 측정 결과에는 입력 본문과 추출값이 그대로 들어갑니다.
+results/
+
+# 자기 데이터로 측정할 때 쓴 fixture는 커밋하지 않습니다.
+fixtures/*.json
+!fixtures/sample-*.json
